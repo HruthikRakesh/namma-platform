@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D47A1"
+    android:padding="16dp">
+
+    <!-- TITLE -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Namma Platform"
+        android:textColor="#FFD600"
+        android:textSize="28sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Local Railway Guide"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- FROM STATION -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="From Station"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <AutoCompleteTextView
+        android:id="@+id/fromStationInput"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Type From Station"
+        android:padding="12dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:background="#FFFFFF"
+        android:completionThreshold="1"
+        android:drawableEnd="@android:drawable/arrow_down_float"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- TO STATION -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="To Station"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <AutoCompleteTextView
+        android:id="@+id/toStationInput"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Type To Station"
+        android:padding="12dp"
+        android:textColor="#000000"
+        android:textColorHint="#666666"
+        android:background="#FFFFFF"
+        android:completionThreshold="1"
+        android:drawableEnd="@android:drawable/arrow_down_float"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- DATE -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Journey Date"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/dateButton"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Select Date"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:backgroundTint="#FFD600"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- SEARCH BUTTON -->
+
+    <Button
+        android:id="@+id/searchButton"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="SEARCH TRAINS"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:backgroundTint="#FFD600"/>
+
+    <!-- RESULT -->
+
+    <TextView
+        android:id="@+id/platformText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next Train: Platform 2"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="30dp"/>
+
+</LinearLayout>
